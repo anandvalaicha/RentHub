@@ -1,4 +1,5 @@
 # RentHub
+<<<<<<< HEAD
 
 RentHub is a full-stack web application starter built with a React frontend and an Express backend. The project is organized into two main parts:
 
@@ -146,3 +147,6 @@ Potential ideas for expanding the project include:
 ## License
 
 This project is currently unlicensed unless you add a custom license file.
+=======
+Full-stack real estate rental management platform built with Node.js, TypeScript, React and PostgreSQL.
+>>>>>>> 28f1047963010ab6a1c371dd116655032b377af2
